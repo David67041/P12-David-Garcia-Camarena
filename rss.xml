@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF8"?>
-<rss version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" >
 <channel>
-<title>Sobreviviendo a Inés </title>
+<title>Mi opinion de algunas películas</title>
 <link>https://david67041.github.io/P12-David-Garcia-Camarena/</link>
-<description> </description>Ç
+<description>en este canal hablaremos de distintas pelicuas tanto de sus aspectos positivos como negativos</description>
 <language>es-es</language>
-<lastBuildDate>Sun, 27 Dec 2026 18:30:00 +0100<lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:30:00 +0100</lastBuildDate>
 <atom:link href="https://david67041.github.io/P12-David-Garcia-Camarena/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Primera entrada</title>
 <link>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-27.html</link>
 <guid>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-27.html</guid>
 <pubDate>Sun, 27 Dec 2026 18:30:00 +0100</pubDate>
-<description></description>
+<description>La utlima pelicul de los vengadores y la primera aparición de doom</description>
 </item>
 </channel>
 </rss>
