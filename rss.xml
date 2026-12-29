@@ -8,11 +8,18 @@
 <lastBuildDate>Sun, 27 Dec 2026 18:30:00 +0100</lastBuildDate>
 <atom:link href="https://david67041.github.io/P12-David-Garcia-Camarena/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Primera entrada</title>
+<title>IT</title>
+<link>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-29.html</link>
+<guid>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-29.html</guid>
+<pubDate>Sun, 29 Dec 2026 12:03:00 +0100</pubDate>
+<description>repasaremos la saga de peliculas de IT con su comaparación con el libro</description>
+</item>
+<item>
+<title>Doctor Doom</title>
 <link>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-27.html</link>
 <guid>https://david67041.github.io/P12-David-Garcia-Camarena/entradas/2026-12-27.html</guid>
 <pubDate>Sun, 27 Dec 2026 18:30:00 +0100</pubDate>
-<description>La utlima pelicul de los vengadores y la primera aparición de doom</description>
+<description>La utlima pelicul de los vengadores y la primera aparición de doom sus pros y contras</description>
 </item>
 </channel>
 </rss>
